@@ -44,17 +44,17 @@ Portfolio completo em **[dalpra0.dev/projects](https://dalpra0.dev/projects)**.
 ## Atividade recente
 
 <!--START:ACTIVITY-->
-**Último push:** [`MesaRedonda-TrabalhoBackendPUCPR`](https://github.com/DalPra0/MesaRedonda-TrabalhoBackendPUCPR) · `Kotlin` · 19/11/2026
+**Último push:** [`DemoNodeBR`](https://github.com/DalPra0/DemoNodeBR) · `Swift` · 02/12/2026
 
-> Collaborative game-night & shared music-queue backend | Spring Boot/Kotlin, JPA, JWT. PUCPR Back-End final project.
+> Sem descrição no GitHub.
 
 **Repositórios recentes**
 
-- [`MesaRedonda-TrabalhoBackendPUCPR`](https://github.com/DalPra0/MesaRedonda-TrabalhoBackendPUCPR) · Kotlin · 19/11/2026
-- [`Kuruxu`](https://github.com/DalPra0/Kuruxu) · Swift · 18/11/2026
+- [`DemoNodeBR`](https://github.com/DalPra0/DemoNodeBR) · Swift · 02/12/2026
+- [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · Swift · 02/12/2026
+- [`Kuruxu`](https://github.com/DalPra0/Kuruxu) · Swift · 02/12/2026
+- [`MesaRedonda-TrabalhoBackendPUCPR`](https://github.com/DalPra0/MesaRedonda-TrabalhoBackendPUCPR) · Kotlin · 02/12/2026
 - [`umaMusicaPorDia`](https://github.com/DalPra0/umaMusicaPorDia) · Swift · 18/11/2026
-- [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · Swift · 18/11/2026
-- [`siteDrinks`](https://github.com/DalPra0/siteDrinks) · Java · 10/09/2026
 <!--END:ACTIVITY-->
 
 ---
@@ -111,7 +111,7 @@ Mais case studies e demos em **[dalpra0.dev](https://dalpra0.dev)**.
 | --- | --- |
 | Repositórios públicos | **76** |
 | Linguagens mais usadas | `Swift` ×19 · `Python` ×17 · `HTML` ×9 |
-| Atualizado em | 30/11/2026 18:31 UTC |
+| Atualizado em | 02/12/2026 00:24 UTC |
 <!--END:STATS-->
 
 ---
