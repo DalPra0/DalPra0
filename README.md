@@ -31,10 +31,10 @@
 ## in a nutshell
 
 ```text
-    iOS @ Mitel               Swift, SwiftUI, SIP/VoIP, push, Microsoft 365
+    iOS @ Mitel (estágio)     Swift, SwiftUI, SIP/WebRTC, Microsoft Graph, testes
   🎓  BSI @ PUCPR              trilha iOS, mobile, cloud e tecnologias emergentes
   🏛  Apple Developer Academy   ARKit, RealityKit, FamilyControls, App Store
-  📱  produtos publicados       Kuruxu · Dice & Dragons · Bentô · Termo de Bloqueio
+  📱  produtos publicados       Lero · Kuruxu · Dice & Dragons · Bentô
 ```
 
 Portfolio completo em **[dalpra0.dev/projects](https://dalpra0.dev/projects)**.
@@ -61,14 +61,15 @@ Portfolio completo em **[dalpra0.dev/projects](https://dalpra0.dev/projects)**.
 
 ## Projetos em destaque
 
-| Projeto | O que é |
-| --- | --- |
-| [**Kuruxu**](https://dalpra0.dev/projects) | Astronomia Tupi-Guarani em AR — cartas físicas + ARKit para montar constelações |
-| [**Dice & Dragons**](https://dalpra0.dev/projects) | Rolagem de dados para RPG na App Store — SwiftUI + Three.js via JavaScriptCore |
-| [**Termo de Bloqueio**](https://dalpra0.dev/projects) | Bloqueia apps até você vencer o desafio diário — FamilyControls & Screen Time API |
-| [**Bentô**](https://dalpra0.dev/projects) | Collage diário de bentô — publicado na App Store com export pro Instagram |
-| [**Buggy Helps**](https://dalpra0.dev/projects) | Swift Playgrounds sobre golpes digitais — projeto Swift Student Challenge / WWDC26 |
-| [**Rio Alerta**](https://github.com/DalPra0/RioAlerta) | IoT de alerta de enchentes — premiado na OBT, ESP32 + app mobile |
+| Projeto | O que é | Links |
+| --- | --- | --- |
+| **Lero** | O passaporte de Curitiba: descubra lugares, faça check-in e colecione selos. App iOS em SwiftUI, feito em equipe (3 designers e 2 devs) | [App Store](https://apps.apple.com/br/app/lero-descubra-lugares/id6821126406) · [código](https://github.com/MaisOuMenos170/LeroApp) · [site](https://lero.social) |
+| **Kuruxu** | Astronomia Tupi-Guarani em AR — cartas físicas + ARKit para montar constelações | [App Store](https://apps.apple.com/us/app/kuruxu-astronomia-ind%C3%ADgena/id6755314638) · [código](https://github.com/DalPra0/Kuruxu) |
+| **Dice & Dragons** | Rolagem de dados para RPG — SwiftUI + Three.js via JavaScriptCore | [App Store](https://apps.apple.com/br/app/dice-dragons/id6753774229) · [código](https://github.com/DalPra0/Nano04DnDice) |
+| **Bentô** | Collage diário de bentô, com export pro Instagram | [App Store](https://apps.apple.com/br/app/bent%C3%B4/id6760786880) · [código](https://github.com/DalPra0/umaMusicaPorDia) |
+| **Termo de Bloqueio** | Bloqueia apps até você vencer o desafio diário — FamilyControls & Screen Time API. *Em desenvolvimento* | [código](https://github.com/DalPra0/TermoDeBloqueio) |
+| **Buggy Helps** | Swift Playgrounds sobre golpes digitais — projeto Swift Student Challenge / WWDC26 | [portfólio](https://dalpra0.dev/projects) |
+| **Rio Alerta** | IoT de alerta de enchentes — premiado na OBT, ESP32 + app mobile | [código](https://github.com/DalPra0/RioAlerta) |
 
 Mais case studies e demos em **[dalpra0.dev](https://dalpra0.dev)**.
 
@@ -102,7 +103,6 @@ Mais case studies e demos em **[dalpra0.dev](https://dalpra0.dev)**.
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DalPra0&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&bg_color=00000000" alt="GitHub stats"/>
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=DalPra0&theme=transparent&hide_border=true&background=00000000" alt="GitHub streak"/>
 </p>
 
