@@ -44,15 +44,15 @@ Portfolio completo em **[dalpra0.dev/projects](https://dalpra0.dev/projects)**.
 ## Atividade recente
 
 <!--START:ACTIVITY-->
-**Último push:** [`Kuruxu`](https://github.com/DalPra0/Kuruxu) · `Swift` · 09/12/2026
+**Último push:** [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · `Swift` · 11/12/2026
 
-> Tupi-Guarani astronomy in augmented reality with physical star cards. ARKit + RealityKit.
+> 3D dice roller for D&D and tabletop RPGs. SwiftUI + Three.js in a WebView. On the App Store.
 
 **Repositórios recentes**
 
+- [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · Swift · 11/12/2026
 - [`Kuruxu`](https://github.com/DalPra0/Kuruxu) · Swift · 09/12/2026
 - [`DemoNodeBR`](https://github.com/DalPra0/DemoNodeBR) · Swift · 02/12/2026
-- [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · Swift · 02/12/2026
 - [`MesaRedonda-TrabalhoBackendPUCPR`](https://github.com/DalPra0/MesaRedonda-TrabalhoBackendPUCPR) · Kotlin · 02/12/2026
 - [`umaMusicaPorDia`](https://github.com/DalPra0/umaMusicaPorDia) · Swift · 18/11/2026
 <!--END:ACTIVITY-->
@@ -111,7 +111,7 @@ Mais case studies e demos em **[dalpra0.dev](https://dalpra0.dev)**.
 | --- | --- |
 | Repositórios públicos | **76** |
 | Linguagens mais usadas | `Swift` ×19 · `Python` ×17 · `HTML` ×9 |
-| Atualizado em | 10/12/2026 22:01 UTC |
+| Atualizado em | 11/12/2026 22:56 UTC |
 <!--END:STATS-->
 
 ---
