@@ -44,17 +44,17 @@ Portfolio completo em **[dalpra0.dev/projects](https://dalpra0.dev/projects)**.
 ## Atividade recente
 
 <!--START:ACTIVITY-->
-**Último push:** [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · `Swift` · 11/12/2026
+**Último push:** [`WatchGuard`](https://github.com/DalPra0/WatchGuard) · `Python` · 18/12/2026
 
-> 3D dice roller for D&D and tabletop RPGs. SwiftUI + Three.js in a WebView. On the App Store.
+> Sem descrição no GitHub.
 
 **Repositórios recentes**
 
-- [`Nano04DnDice`](https://github.com/DalPra0/Nano04DnDice) · Swift · 11/12/2026
-- [`Kuruxu`](https://github.com/DalPra0/Kuruxu) · Swift · 09/12/2026
-- [`DemoNodeBR`](https://github.com/DalPra0/DemoNodeBR) · Swift · 02/12/2026
-- [`MesaRedonda-TrabalhoBackendPUCPR`](https://github.com/DalPra0/MesaRedonda-TrabalhoBackendPUCPR) · Kotlin · 02/12/2026
-- [`umaMusicaPorDia`](https://github.com/DalPra0/umaMusicaPorDia) · Swift · 18/11/2026
+- [`WatchGuard`](https://github.com/DalPra0/WatchGuard) · Python · 18/12/2026
+- [`Hello-Me`](https://github.com/DalPra0/Hello-Me) · Swift · 18/12/2026
+- [`MesaRedonda-TrabalhoBackendPUCPR`](https://github.com/DalPra0/MesaRedonda-TrabalhoBackendPUCPR) · Kotlin · 18/12/2026
+- [`lobinhosAtropelados`](https://github.com/DalPra0/lobinhosAtropelados) · Swift · 18/12/2026
+- [`mac-customization`](https://github.com/DalPra0/mac-customization) · Shell · 18/12/2026
 <!--END:ACTIVITY-->
 
 ---
@@ -110,8 +110,8 @@ Mais case studies e demos em **[dalpra0.dev](https://dalpra0.dev)**.
 | Métrica | Valor |
 | --- | --- |
 | Repositórios públicos | **76** |
-| Linguagens mais usadas | `Swift` ×19 · `Python` ×17 · `HTML` ×9 |
-| Atualizado em | 18/12/2026 12:04 UTC |
+| Linguagens mais usadas | `Swift` ×20 · `Python` ×17 · `HTML` ×9 |
+| Atualizado em | 19/12/2026 11:34 UTC |
 <!--END:STATS-->
 
 ---
